@@ -1,0 +1,14 @@
+F:\Eniola\vscode\OOP Example3\MathApp\obj\Debug\net9.0\MathAp.GeneratedMSBuildEditorConfig.editorconfig
+F:\Eniola\vscode\OOP Example3\MathApp\obj\Debug\net9.0\MathAp.AssemblyInfoInputs.cache
+F:\Eniola\vscode\OOP Example3\MathApp\obj\Debug\net9.0\MathAp.AssemblyInfo.cs
+F:\Eniola\vscode\OOP Example3\MathApp\obj\Debug\net9.0\MathAp.csproj.CoreCompileInputs.cache
+F:\Eniola\vscode\OOP Example3\MathApp\bin\Debug\net9.0\MathAp.exe
+F:\Eniola\vscode\OOP Example3\MathApp\bin\Debug\net9.0\MathAp.deps.json
+F:\Eniola\vscode\OOP Example3\MathApp\bin\Debug\net9.0\MathAp.runtimeconfig.json
+F:\Eniola\vscode\OOP Example3\MathApp\bin\Debug\net9.0\MathAp.dll
+F:\Eniola\vscode\OOP Example3\MathApp\bin\Debug\net9.0\MathAp.pdb
+F:\Eniola\vscode\OOP Example3\MathApp\obj\Debug\net9.0\MathAp.dll
+F:\Eniola\vscode\OOP Example3\MathApp\obj\Debug\net9.0\refint\MathAp.dll
+F:\Eniola\vscode\OOP Example3\MathApp\obj\Debug\net9.0\MathAp.pdb
+F:\Eniola\vscode\OOP Example3\MathApp\obj\Debug\net9.0\MathAp.genruntimeconfig.cache
+F:\Eniola\vscode\OOP Example3\MathApp\obj\Debug\net9.0\ref\MathAp.dll
